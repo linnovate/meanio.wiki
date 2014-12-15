@@ -17,7 +17,7 @@ Each of these tasks will be dicussed in more detail.
 
 ### Singleton operation
 
-There may be only one instance of Meanio. This is achieved in the Meanio constructor, by setting a global property Singleton of the Meanio functin to `this`.
+There may be only one instance of Meanio. This is achieved in the Meanio constructor, by setting a global property Singleton of the Meanio function to `this`.
 
 ### Dependency handling
 Meanio inherits from lazy-dependable; methods `register`, `resolve` and `get` are available on the Meanio.prototype.
