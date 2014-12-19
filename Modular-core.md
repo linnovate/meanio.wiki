@@ -56,4 +56,4 @@ Core initiates the communication by calling the Core module's entry function (so
 Core module modifies the Meanio function and creates possibilities to all other elements of the mean.io framework to ask for services from the Core module throughout the lifecycle of the Meanio instance.
 
 #### Abstraction layers
-Since a Core module's job might turn out to be complex and layered, it proves beneficial for a Core module to further "layerize" the services it offers. Here is where a concept of Abstraction layers comes in handy.
+Since a Core module's job might turn out to be complex and layered, it proves beneficial for a Core module to further "layerize" the services it offers. Here is where a concept of [Abstraction layers](Abstraction-layers-and-Engines) comes in handy.
