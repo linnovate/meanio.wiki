@@ -2,8 +2,10 @@ Pretty easy to add packages to mean using meanio!
 
 Steps:
 
+```javascript
 npm install -g meanio  
 npm install -g mean-cli  
+```
 
 // first
 mean init testApp
