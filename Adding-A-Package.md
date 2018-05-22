@@ -1,6 +1,6 @@
 Pretty easy to add packages to mean using meanio!
 
-Steps:
+Steps:   
 // first install 
 ```javascript
 npm install -g meanio  
